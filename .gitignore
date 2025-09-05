@@ -1,0 +1,36 @@
+# Ignore virtual environment
+venv/
+ENV/
+.venv/
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Ignore Jupyter Notebook checkpoints (if any)
+.ipynb_checkpoints/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE/project settings
+.vscode/
+.idea/
+
+# Ignore logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Ignore compiled files
+*.so
+*.dll
+*.exe
+*.out
+
+# Ignore environment/secret files
+.env
+*.env
